@@ -147,7 +147,7 @@ document.getElementById('raf').innerHTML = NP.GAMES.filter(g => g.status !== 'se
 })();
 // vitrin: ana gorseller yavas yakinlasma + capraz gecis; alttaki etiket oyunu soyler
 (() => {
-  const list = ['pixel-element-td', 'pixel-kradot-backpack', 'pixel-roll-dungeon', 'pixel-hype-puzzle'].map(NP.game);
+  const list = ['element-td', 'kradot-backpack', 'roll-dungeon', 'hype-puzzle'].map(NP.game);
   const box = document.getElementById('vitrin'), ad = document.getElementById('simdi-ad'), link = document.getElementById('simdi');
   box.innerHTML = list.map((g, i) => `<img src="${g.art}" alt="" class="${i ? '' : 'on'}" style="--c1:${g.c1}">`).join('');
   const imgs = box.querySelectorAll('img');

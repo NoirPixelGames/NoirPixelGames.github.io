@@ -17,7 +17,7 @@ NP.STATUS = {
 };
 
 NP.GAMES = [
-  { slug: 'pixel-roll-dungeon', name: 'Roll Dungeon', genre: 'Zar & poker RPG', status: 'live', test: true, pkg: 'com.noirpixel.pixelrolldungeon', testPage: 'test.html',
+  { slug: 'roll-dungeon', name: 'Roll Dungeon', genre: 'Zar & poker RPG', status: 'live', test: true, pkg: 'com.noirpixel.pixelrolldungeon', testPage: 'test.html',
     c1: '#9b5cff', c2: '#120a1f', icon: 'img/icon_prd.webp', art: 'assets/feature.webp',
     shots: ['01_menu_en', '04_battle_en', '05_battle_strike_en', '06_codex_en', '08_reward_en', '09_ice_battle_en'].map(f => `img/prd_${f}.webp`),
     lede: 'Zar ve poker eli üzerine kurulu karanlık fantastik bir zindan RPG’si. Her atış bir karar, her el bir strateji.',
@@ -25,7 +25,7 @@ NP.GAMES = [
       ['Derinleşen zindan', 'Her kat yeni düşmanlar, kalıntılar ve risk ile ödül arasında bir seçim getirir.'],
       ['Arena ve sıralama', 'Kendi sunucumuz üzerinden diğer oyuncularla yarış, sezonluk sıralamaya gir.']],
     facts: ['RPG', 'Roguelike', 'Çevrimdışı oynanır', '8 dil'] },
-  { slug: 'pixel-daily-puzzles', name: 'Daily Logic Puzzles', genre: 'Günlük mantık bulmacaları', status: 'out', pkg: 'com.noirpixel.pixeldailypuzzles',
+  { slug: 'daily-puzzles', name: 'Daily Logic Puzzles', genre: 'Günlük mantık bulmacaları', status: 'out', pkg: 'com.noirpixel.pixeldailypuzzles',
     c1: '#5b8cff', c2: '#0b1230', icon: 'img/icon_dlp.png', art: 'img/dlp_feature.png',
     shots: ['home', 'kings', 'sudoku', 'grupla'].map(n => `img/pdp_shot_${n}.jpg`),
     lede: 'On dört klasik mantık bulmacası, her gün yeni bölümler. Tamamen çevrimdışı, saat yok, acele yok.',
@@ -33,7 +33,7 @@ NP.GAMES = [
       ['Serini koru', 'Günlük seri, istatistikler ve kendi rekorların.'],
       ['Sakin tasarım', 'Koyu tema, büyük yazı seçeneği, internet gerekmez.']],
     facts: ['Bulmaca', 'Günlük', 'Çevrimdışı', '16 dil'] },
-  { slug: 'pixel-hype-puzzle', name: 'Hype Puzzles Online', genre: 'Parti & bilgi oyunları', status: 'live', test: true, pkg: 'com.noirpixel.pixelhypepuzzle', testPage: 'pixel-hype-puzzle/test.html',
+  { slug: 'hype-puzzle', name: 'Hype Puzzles Online', genre: 'Parti & bilgi oyunları', status: 'live', test: true, pkg: 'com.noirpixel.pixelhypepuzzle', testPage: 'pixel-hype-puzzle/test.html',
     c1: '#FF8A1F', c2: '#0f0f43', icon: 'img/icon_hpo.webp', art: 'assets/hpo_feature.webp',
     shots: ['home', 'survey', 'quiz', 'wheel'].map(n => `../assets/php_shot_${n}.jpg`),
     lede: 'Bilgi, kelime ve çizim oyunları; hepsi sınırsız, hepsi canlı. Kim çevrimiçi gör, salona gir, rakibini yen.',
@@ -41,7 +41,7 @@ NP.GAMES = [
       ['Çiz Puanla', 'Herkese aynı konu, bir dakika süre; kazananlar ertesi sabah.'],
       ['Canlı odalar', '1v1 eşleşme ya da 6 harfli kodla arkadaşlarınla oda.']],
     facts: ['Parti', 'Bilgi yarışması', '4 dil'] },
-  { slug: 'pixel-kradot-backpack', name: 'Kradot Backpack Battler', genre: 'Çanta auto-battler', status: 'test', pkg: 'com.noirpixel.kradotbackpack', testPage: 'pixel-kradot-backpack/test.html',
+  { slug: 'kradot-backpack', name: 'Kradot Backpack Battler', genre: 'Çanta auto-battler', status: 'out', pkg: 'com.noirpixel.kradotbackpack', testPage: 'pixel-kradot-backpack/test.html',
     c1: '#e0a64a', c2: '#150f08', icon: 'img/icon_bp.webp', art: 'assets/backpack/feature.webp',
     shots: ['03_combat', '02_prep', '01_tooltip', '09_market', '05_heroes', '06_forge', '08_codex'].map(f => `img/bp_${f}.webp`),
     lede: 'Kradot evreninde bir çanta savaşı. Çantanı diz, eşyaları birleştir, kahramanın kendi başına savaşsın.',
@@ -49,18 +49,18 @@ NP.GAMES = [
       ['219 eşya, 96 füzyon', 'Hançer ve vampir dişi yan yana gelince yeni bir silah doğar.'],
       ['Gaspçı Kral’a 15 kupa', 'Dört kahraman, saha anomalileri ve diğer oyuncuların kazanan çantaları.']],
     facts: ['Otomatik savaş', '219 eşya', '4 kahraman', '16 dil'] },
-  { slug: 'pixel-element-td', name: 'Element TD', genre: 'Dört elementli kule savunması', status: 'test', pkg: 'com.noirpixel.pixelelementtd', testPage: 'element-td/test.html',
+  { slug: 'element-td', name: 'Element TD', genre: 'Dört elementli kule savunması', status: 'test', pkg: 'com.noirpixel.pixelelementtd', testPage: 'element-td/test.html',
     c1: '#5fb8ff', c2: '#0b0e1a', icon: 'img/etd_icon.webp', art: 'img/etd_feature.webp',
     lede: 'Ateş, buz, toprak ve yıldırım. Dört elementin kulesini geçide diz, dalga dalga gelen sürüyü durdur.',
     features: [['Dört element', 'Ateş yakar, buz yavaşlatır, toprak durdurur, yıldırım zincirlenir.'],
       ['Geçidi tut', 'Sürü tek yoldan gelir; kulelerin yeri her şeyi belirler.'],
       ['Dalga dalga', 'Goblinler, orklar ve daha büyükleri; her dalga zayıf noktanı arar.']],
     facts: ['Kule savunması', 'Strateji'] },
-  { slug: 'pixel-kradot-td', name: 'Kradot TD', genre: 'Şerit savunması', status: 'dev', mono: 'KT', c1: '#c43c3c', c2: '#140909',
+  { slug: 'kradot-td', name: 'Kradot TD', genre: 'Şerit savunması', status: 'dev', mono: 'KT', c1: '#c43c3c', c2: '#140909',
     lede: 'Kradot evreninde şeridini kur, ekonomini büyüt, rakibine akın gönder.' },
-  { slug: 'pixel-fm', name: 'FM', genre: 'Futbol menajerliği · çalışma adı', status: 'dev', mono: 'FM', c1: '#3ddc84', c2: '#07140d',
+  { slug: 'fm', name: 'FM', genre: 'Futbol menajerliği · çalışma adı', status: 'dev', mono: 'FM', c1: '#3ddc84', c2: '#07140d',
     lede: 'Kadronu kur, taktiğini seç, sezonu yönet.' },
-  { slug: 'pixel-doomsday', name: 'Doomsday Shelter', genre: 'Hayatta kalma', status: 'out', pkg: 'com.noirpixel.doomsdayshelter', testPage: 'pixel-doomsday-shelter/test.html',
+  { slug: 'doomsday', name: 'Doomsday Shelter', genre: 'Hayatta kalma', status: 'out', pkg: 'com.noirpixel.doomsdayshelter', testPage: 'pixel-doomsday-shelter/test.html',
     c1: '#ff4a3d', c2: '#0a0c18', icon: 'img/icon_dds.png', art: 'img/dds_feature.jpg',
     lede: 'Sirenler çaldı! 60 saniyede aileni ve erzakını topla, sığınakta hayatta kal.',
     features: [['60 saniye', 'Sirenler çalarken evden kimi ve neyi alacağını sen seç.'],
@@ -87,7 +87,8 @@ NP.chips = g => `<span class="st ${NP.STATUS[g.status].cls}">${NP.STATUS[g.statu
 NP.count = k => k === 'all' ? NP.GAMES.length
   : k === 'test' ? NP.GAMES.filter(g => g.status === 'test' || g.test).length
   : NP.GAMES.filter(g => g.status === k).length;
-NP.game = slug => NP.GAMES.find(g => g.slug === slug);
+// eski adresler (pixel- onekli) de calisir
+NP.game = slug => slug && NP.GAMES.find(g => g.slug === String(slug).replace(/^pixel-/, ''));
 
 // oyun karti (raf ve katalog ortak)
 NP.card = (g, i = 0) => {
