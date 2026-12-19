@@ -378,4 +378,11 @@ NP.KEYS = ["İçeriğe geç",
 "Tek oyunculu",
 "Yayında · Günlük mantık bulmacaları",
 "Kapalı test · Hayatta kalma",
-"14 dil"];
+"30 dil",
+"Günün evi",
+"Her gün herkese aynı ev. Günlük ve haftalık görevleri bitir, damga topla, kostüm kazan.",
+"Seferler",
+"Telsizi dinle, haritadan bir yer seç, erzak için dışarı çık. Dönüş garanti değil.",
+"Kaydın seninle",
+"Play Games ile giriş yap: kaydın buluta yedeklensin, adın skor tablosuna yazılsın.",
+"12 farklı son"];
