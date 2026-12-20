@@ -116,5 +116,21 @@ NP.LANG = NP.LANG || {}; NP.LANG['pl'] = {
 349:"Fala za falą",350:"Gobliny, orki i coś większego; każda fala szuka słabego punktu.",351:"Strategia",
 354:"Zbuduj swoją ścieżkę w uniwersum Kradot, rozwijaj gospodarkę, wysyłaj najazdy na rywala.",355:"Powiadom mnie <span class=\"arr\">↗</span>",358:"Zbuduj kadrę, wybierz taktykę, poprowadź sezon.",361:"Spróbuj przetrwać w postapokaliptycznym świecie.",
 364:"Dostępna",365:"Pobierz z Google Play <span class=\"arr\">↗</span>",366:"Czternaście klasycznych łamigłówek logicznych, nowe poziomy codziennie. W pełni offline, bez zegara, bez pośpiechu.",367:"Sudoku, Nonogram, Królowe i więcej; codziennie nowe poziomy.",368:"16 języków",369:"Wyją syreny! Uratuj rodzinę i zapasy w 60 sekund i przetrwaj w schronie.",370:"60 sekund",371:"Gdy wyją syreny, decydujesz, kogo i co zabrać z domu.",372:"Dni w schronie",373:"Racjonuj zapasy, decyduj przy wydarzeniach, licz dni.",374:"Wybierz przywódcę",375:"To, kto prowadzi rodzinę, zmienia całą grę.",376:"Jeden gracz",377:"Dostępna · Codzienne łamigłówki logiczne",378:"Test zamknięty · Przetrwanie",379:"30 języków",
-380:"Dom dnia",381:"Codziennie ten sam dom dla wszystkich. Wypełniaj cele dzienne i tygodniowe, zbieraj pieczątki i zdobywaj stroje.",382:"Wyprawy",383:"Słuchaj radia, wybierz miejsce na mapie i wyrusz po zapasy. Powrót nie jest gwarantowany.",384:"Twój zapis jest z tobą",385:"Zaloguj się do Play Games, by zapisać grę w chmurze i trafić do rankingu.",386:"12 różnych zakończeń"
+380:"Dom dnia",381:"Codziennie ten sam dom dla wszystkich. Wypełniaj cele dzienne i tygodniowe, zbieraj pieczątki i zdobywaj stroje.",382:"Wyprawy",383:"Słuchaj radia, wybierz miejsce na mapie i wyrusz po zapasy. Powrót nie jest gwarantowany.",384:"Twój zapis jest z tobą",385:"Zaloguj się do Play Games, by zapisać grę w chmurze i trafić do rankingu.",386:"12 różnych zakończeń",
+387:"Menedżer piłkarski · tytuł roboczy",
+388:"Przetrwanie na Marsie",
+389:"Zarządzanie szkołą gladiatorów",
+390:"Celnik · tytuł roboczy",
+391:"Rejestracja wstępna otwarta · Gry imprezowe i quizy",
+392:"Dostępna · Plecakowy auto-battler",
+393:"Dostępna · Survival",
+394:"Dołącz do zamkniętego testu",
+395:"Pracujesz w kontroli celnej na lotnisku. Sprawdź paszport, walizkę i opowiedzianą historię; to ty decydujesz, kto przejdzie.",
+396:"Prowadzisz szkołę gladiatorów. Wybierz wojowników, wyszkól ich i wyślij na arenę; dbaj o zadowolenie tłumu i patronów.",
+397:"Zamieć czerwony pył, zbuduj swój Hab, wyhoduj ziemniaki. Krok po kroku zmień Marsa w miejsce do życia.",
+398:"Zrzut ekranu Doomsday Shelter",
+399:"Logo poziome (ciemne tło)",
+400:"Logo poziome (przezroczyste)",
+401:"Logo pionowe",
+402:"Ikona studia"
 };

@@ -116,5 +116,21 @@ NP.LANG = NP.LANG || {}; NP.LANG['fr'] = {
 349:"Vague après vague",350:"Gobelins, orcs et pire encore ; chaque vague cherche ton point faible.",351:"Stratégie",
 354:"Bâtis ton couloir dans l’univers de Kradot, développe ton économie, lance des raids chez ton rival.",355:"Être prévenu <span class=\"arr\">↗</span>",358:"Compose ton effectif, choisis ta tactique, mène la saison.",361:"Essaie de tenir debout dans un monde post-apocalyptique.",
 364:"Disponible",365:"Disponible sur Google Play <span class=\"arr\">↗</span>",366:"Quatorze puzzles de logique classiques, de nouveaux niveaux chaque jour. Entièrement hors ligne, sans chrono, sans stress.",367:"Sudoku, Nonogram, Reines et plus encore ; de nouveaux niveaux chaque jour.",368:"16 langues",369:"Les sirènes hurlent ! Sauve ta famille et tes provisions en 60 secondes et survis dans l’abri.",370:"60 secondes",371:"Pendant que les sirènes hurlent, choisis qui et quoi emporter de la maison.",372:"Des jours dans l’abri",373:"Rationne les provisions, tranche face aux événements, compte les jours.",374:"Choisis ton chef",375:"Celui qui mène la famille change toute la partie.",376:"Solo",377:"Disponible · Puzzles de logique quotidiens",378:"Test fermé · Survie",379:"30 langues",
-380:"Maison du jour",381:"Chaque jour, la même maison pour tous. Remplis les objectifs du jour et de la semaine, collecte des tampons et gagne des tenues.",382:"Expéditions",383:"Écoute la radio, choisis un lieu sur la carte et pars chercher des provisions. Le retour n’est pas garanti.",384:"Ta sauvegarde te suit",385:"Connecte-toi à Play Games pour sauvegarder ta partie dans le cloud et entrer au classement.",386:"12 fins différentes"
+380:"Maison du jour",381:"Chaque jour, la même maison pour tous. Remplis les objectifs du jour et de la semaine, collecte des tampons et gagne des tenues.",382:"Expéditions",383:"Écoute la radio, choisis un lieu sur la carte et pars chercher des provisions. Le retour n’est pas garanti.",384:"Ta sauvegarde te suit",385:"Connecte-toi à Play Games pour sauvegarder ta partie dans le cloud et entrer au classement.",386:"12 fins différentes",
+387:"Gestion de football · titre provisoire",
+388:"Survie sur Mars",
+389:"Gestion d’une école de gladiateurs",
+390:"Douanier · titre provisoire",
+391:"Pré-inscription ouverte · Jeux d’ambiance &amp; quiz",
+392:"Disponible · Auto-battler de sac",
+393:"Disponible · Survie",
+394:"Rejoindre le test fermé",
+395:"Tu es à la douane d’un aéroport. Vérifie le passeport, la valise et l’histoire racontée ; c’est toi qui décides qui passe.",
+396:"Tu diriges une école de gladiateurs. Choisis tes combattants, entraîne-les et envoie-les dans l’arène ; garde la foule et tes mécènes satisfaits.",
+397:"Balaie la poussière rouge, construis ton Hab, fais pousser tes patates. Rends Mars habitable, pas à pas.",
+398:"Capture d’écran de Doomsday Shelter",
+399:"Logo horizontal (fond sombre)",
+400:"Logo horizontal (transparent)",
+401:"Logo vertical",
+402:"Icône du studio"
 };

@@ -1,4 +1,4 @@
-// Noir Pixel v2 — 16 dil. Kaynak dil Turkce (sayfanin kendisi); ceviriler lang/<kod>.js icinde,
+// Noir Pixel v2 — 30 dil. Kaynak dil Turkce (sayfanin kendisi); ceviriler lang/<kod>.js icinde,
 // lang/keys.js'teki Turkce metinlerle ayni sirada dizi olarak durur. Metin = anahtar: HTML'e etiket eklemek gerekmez.
 // Secim sirasi: kayitli secim > tarayici dilleri (bolgesel) > Turkiye disi icin English.
 (() => {
@@ -7,22 +7,29 @@
     ['tr', 'Türkçe'], ['en', 'English'], ['de', 'Deutsch'], ['fr', 'Français'], ['es', 'Español'], ['it', 'Italiano'],
     ['pt-BR', 'Português (BR)'], ['pl', 'Polski'], ['ru', 'Русский'], ['ar', 'العربية'], ['hi', 'हिन्दी'], ['id', 'Bahasa Indonesia'],
     ['ja', '日本語'], ['ko', '한국어'], ['zh-CN', '简体中文'], ['zh-TW', '繁體中文'],
+    ['uk', 'Українська'], ['nl', 'Nederlands'], ['sv', 'Svenska'], ['cs', 'Čeština'], ['ro', 'Română'], ['hu', 'Magyar'], ['el', 'Ελληνικά'],
+    ['vi', 'Tiếng Việt'], ['ms', 'Bahasa Melayu'], ['fil', 'Filipino'], ['th', 'ไทย'], ['bn', 'বাংলা'], ['fa', 'فارسی'], ['ur', 'اردو'],
   ];
   const CODES = LANGS.map(l => l[0]);
-  const RTL = ['ar'];
-  const FONT = { ja: 'Noto+Sans+JP', ko: 'Noto+Sans+KR', 'zh-CN': 'Noto+Sans+SC', 'zh-TW': 'Noto+Sans+TC', hi: 'Noto+Sans+Devanagari', ar: 'Noto+Sans+Arabic', ru: 'Noto+Serif', pl: null };
+  const RTL = ['ar', 'fa', 'ur'];
+  const FONT = { ja: 'Noto+Sans+JP', ko: 'Noto+Sans+KR', 'zh-CN': 'Noto+Sans+SC', 'zh-TW': 'Noto+Sans+TC', hi: 'Noto+Sans+Devanagari', ar: 'Noto+Sans+Arabic', ru: 'Noto+Serif', pl: null,
+    uk: 'Noto+Serif', el: 'Noto+Serif', vi: 'Noto+Serif', th: 'Noto+Sans+Thai', bn: 'Noto+Sans+Bengali', fa: 'Noto+Sans+Arabic', ur: 'Noto+Sans+Arabic' };
   // bolge -> once onerilecek diller (secicide ustte)
   const REGION = {
-    TR: ['tr', 'en'], DE: ['de', 'en'], AT: ['de', 'en'], CH: ['de', 'fr', 'it'], FR: ['fr', 'en'], BE: ['fr', 'en'], ES: ['es', 'en'],
+    TR: ['tr', 'en'], DE: ['de', 'en'], AT: ['de', 'en'], CH: ['de', 'fr', 'it'], FR: ['fr', 'en'], BE: ['nl', 'fr', 'en'], ES: ['es', 'en'],
     MX: ['es', 'en'], AR: ['es', 'en'], IT: ['it', 'en'], BR: ['pt-BR', 'es'], PT: ['pt-BR', 'es'], PL: ['pl', 'en'], RU: ['ru', 'en'],
-    UA: ['ru', 'en'], SA: ['ar', 'en'], AE: ['ar', 'en'], EG: ['ar', 'en'], IN: ['hi', 'en'], ID: ['id', 'en'], JP: ['ja', 'en'],
+    UA: ['uk', 'en'], SA: ['ar', 'en'], AE: ['ar', 'en'], EG: ['ar', 'en'], IN: ['hi', 'en'], ID: ['id', 'en'], JP: ['ja', 'en'],
     KR: ['ko', 'en'], CN: ['zh-CN', 'en'], TW: ['zh-TW', 'en'], HK: ['zh-TW', 'en'], US: ['en', 'es'], GB: ['en'],
+    NL: ['nl', 'en'], SE: ['sv', 'en'], CZ: ['cs', 'en'], RO: ['ro', 'en'], MD: ['ro', 'en'], HU: ['hu', 'en'], GR: ['el', 'en'], CY: ['el', 'en'],
+    VN: ['vi', 'en'], MY: ['ms', 'en'], BN: ['ms', 'en'], SG: ['en', 'zh-CN'], PH: ['fil', 'en'], TH: ['th', 'en'], BD: ['bn', 'en'], IR: ['fa', 'en'],
+    AF: ['fa', 'en'], PK: ['ur', 'en'],
   };
 
   const norm = tag => {
     const t = (tag || '').toLowerCase();
     if (t.startsWith('zh')) return /tw|hk|mo|hant/.test(t) ? 'zh-TW' : 'zh-CN';
     if (t.startsWith('pt')) return 'pt-BR';
+    if (/^tl\b/.test(t)) return 'fil';
     const base = t.split('-')[0];
     return CODES.includes(base) ? base : null;
   };

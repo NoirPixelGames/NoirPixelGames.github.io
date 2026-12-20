@@ -116,5 +116,21 @@ NP.LANG = NP.LANG || {}; NP.LANG['pt-BR'] = {
 349:"Onda após onda",350:"Goblins, orcs e coisas maiores; cada onda procura seu ponto fraco.",351:"Estratégia",
 354:"Monte sua rota no universo Kradot, faça a economia crescer e envie ataques ao rival.",355:"Quero ser avisado <span class=\"arr\">↗</span>",358:"Monte o elenco, escolha a tática, comande a temporada.",361:"Tente continuar de pé num mundo pós-apocalíptico.",
 364:"Disponível",365:"Baixe no Google Play <span class=\"arr\">↗</span>",366:"Catorze quebra-cabeças de lógica clássicos, fases novas todo dia. Totalmente offline, sem relógio, sem pressa.",367:"Sudoku, Nonograma, Rainhas e mais; fases novas todo dia.",368:"16 idiomas",369:"As sirenes tocaram! Salve sua família e os suprimentos em 60 segundos e sobreviva no abrigo.",370:"60 segundos",371:"Enquanto as sirenes tocam, você escolhe quem e o que levar de casa.",372:"Dias no abrigo",373:"Racione os suprimentos, decida nos eventos, conte os dias.",374:"Escolha seu líder",375:"Quem lidera a família muda o jogo inteiro.",376:"Um jogador",377:"Disponível · Quebra-cabeças de lógica diários",378:"Teste fechado · Sobrevivência",379:"30 idiomas",
-380:"Casa do dia",381:"Todo dia, a mesma casa para todos. Cumpra metas diárias e semanais, junte carimbos e ganhe trajes.",382:"Expedições",383:"Ouça o rádio, escolha um lugar no mapa e saia em busca de suprimentos. A volta não é garantida.",384:"Seu progresso vai com você",385:"Entre no Play Games para salvar seu jogo na nuvem e aparecer no placar.",386:"12 finais diferentes"
+380:"Casa do dia",381:"Todo dia, a mesma casa para todos. Cumpra metas diárias e semanais, junte carimbos e ganhe trajes.",382:"Expedições",383:"Ouça o rádio, escolha um lugar no mapa e saia em busca de suprimentos. A volta não é garantida.",384:"Seu progresso vai com você",385:"Entre no Play Games para salvar seu jogo na nuvem e aparecer no placar.",386:"12 finais diferentes",
+387:"Gerente de futebol · título provisório",
+388:"Sobrevivência em Marte",
+389:"Gestão de escola de gladiadores",
+390:"Agente da alfândega · título provisório",
+391:"Pré-registro aberto · Festa e perguntas",
+392:"Disponível · Auto-battler de mochila",
+393:"Disponível · Sobrevivência",
+394:"Entrar no teste fechado",
+395:"Você trabalha na alfândega de um aeroporto. Confira o passaporte, a mala e a história contada; você decide quem passa.",
+396:"Você comanda uma escola de gladiadores. Escolha seus lutadores, treine-os e leve-os à arena; mantenha a multidão e seus patronos satisfeitos.",
+397:"Varra a poeira vermelha, construa seu Hab, cultive suas batatas. Torne Marte habitável, passo a passo.",
+398:"Captura de tela de Doomsday Shelter",
+399:"Logo horizontal (fundo escuro)",
+400:"Logo horizontal (transparente)",
+401:"Logo vertical",
+402:"Ícone do estúdio"
 };

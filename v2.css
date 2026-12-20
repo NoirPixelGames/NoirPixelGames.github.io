@@ -128,16 +128,20 @@ a { color: inherit; text-decoration: none; }
 @media (max-width: 960px) { .langwrap { margin-left: auto; margin-right: 8px; } .langbox { position: fixed; left: 16px; right: 16px; top: 74px; width: auto; } }
 
 /* yazi sistemleri: serif yalniz Latin; diger alfabelerde Noto ailesine dus */
-html[data-lang="ru"], html[data-lang="pl"] { --serif: "Instrument Serif", "Noto Serif", Georgia, serif; }
+html:is([data-lang="ru"], [data-lang="pl"], [data-lang="uk"], [data-lang="el"]) { --serif: "Instrument Serif", "Noto Serif", Georgia, serif; }
 html[data-lang="ja"] { --serif: "Noto Sans JP", sans-serif; --sans: "Noto Sans JP", "Manrope", sans-serif; }
 html[data-lang="ko"] { --serif: "Noto Sans KR", sans-serif; --sans: "Noto Sans KR", "Manrope", sans-serif; }
 html[data-lang="zh-CN"] { --serif: "Noto Sans SC", sans-serif; --sans: "Noto Sans SC", "Manrope", sans-serif; }
 html[data-lang="zh-TW"] { --serif: "Noto Sans TC", sans-serif; --sans: "Noto Sans TC", "Manrope", sans-serif; }
 html[data-lang="hi"] { --serif: "Noto Sans Devanagari", sans-serif; --sans: "Noto Sans Devanagari", "Manrope", sans-serif; }
-html[data-lang="ar"] { --serif: "Noto Sans Arabic", sans-serif; --sans: "Noto Sans Arabic", "Manrope", sans-serif; }
-html:is([data-lang="ja"], [data-lang="ko"], [data-lang="zh-CN"], [data-lang="zh-TW"], [data-lang="hi"], [data-lang="ar"]) :is(.display, .h2, .h3, .quote) { font-weight: 600; letter-spacing: 0; line-height: 1.2; }
+html[data-lang="vi"] { --serif: "Noto Serif", Georgia, serif; }
+html[data-lang="vi"] :is(.display, .h2, .h3) { line-height: 1.12; }
+html[data-lang="th"] { --serif: "Noto Sans Thai", sans-serif; --sans: "Noto Sans Thai", "Manrope", sans-serif; }
+html[data-lang="bn"] { --serif: "Noto Sans Bengali", sans-serif; --sans: "Noto Sans Bengali", "Manrope", sans-serif; }
+html:is([data-lang="ar"], [data-lang="fa"], [data-lang="ur"]) { --serif: "Noto Sans Arabic", sans-serif; --sans: "Noto Sans Arabic", "Manrope", sans-serif; }
+html:is([data-lang="ja"], [data-lang="ko"], [data-lang="zh-CN"], [data-lang="zh-TW"], [data-lang="hi"], [data-lang="ar"], [data-lang="fa"], [data-lang="ur"], [data-lang="th"], [data-lang="bn"]) :is(.display, .h2, .h3, .quote) { font-weight: 600; letter-spacing: 0; line-height: 1.2; }
 html:is([data-lang="ja"], [data-lang="ko"], [data-lang="zh-CN"], [data-lang="zh-TW"]) .display { font-size: clamp(40px, 7vw, 108px); }
-html:is([data-lang="ja"], [data-lang="ko"], [data-lang="zh-CN"], [data-lang="zh-TW"], [data-lang="ar"], [data-lang="hi"]) :is(.label, .st, .ns-txt, .stats span, .foot h4) { letter-spacing: .04em; }
+html:is([data-lang="ja"], [data-lang="ko"], [data-lang="zh-CN"], [data-lang="zh-TW"], [data-lang="ar"], [data-lang="hi"], [data-lang="fa"], [data-lang="ur"], [data-lang="th"], [data-lang="bn"]) :is(.label, .st, .ns-txt, .stats span, .foot h4) { letter-spacing: .04em; }
 
 /* sagdan sola */
 [dir="rtl"] .label::before { order: 2; }
@@ -365,4 +369,18 @@ a.gcard:hover .g-glow { opacity: .75; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
   @view-transition { navigation: none; }
+}
+
+/* telefon: uzun dillerde (de, ru, uk, nl, fil...) etiket, baslik ve kunye ekrandan tasmasin */
+@media (max-width: 760px) {
+  .hero > .wrap, .hero-foot > *, .two > *, .head > * { min-width: 0; }
+  .hero > .wrap { width: 100%; }
+  .label { letter-spacing: .14em; line-height: 1.5; max-width: 100%; }
+  .display, .h2 { overflow-wrap: break-word; }
+  .stats { flex-wrap: wrap; gap: 20px 28px; }
+  .stats span { letter-spacing: .1em; }
+  .facts { grid-template-columns: fit-content(46%) minmax(0, 1fr); }
+  .facts dt { padding-inline-end: 18px; letter-spacing: .1em; overflow-wrap: anywhere; }
+  .facts dd { overflow-wrap: anywhere; }
+  .big-mail { font-size: min(28px, 5.6vw) !important; }
 }

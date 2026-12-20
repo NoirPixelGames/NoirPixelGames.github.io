@@ -116,5 +116,21 @@ NP.LANG = NP.LANG || {}; NP.LANG['id'] = {
 349:"Gelombang demi gelombang",350:"Goblin, orc, dan yang lebih besar; setiap gelombang mencari titik lemahmu.",351:"Strategi",
 354:"Bangun jalurmu di semesta Kradot, kembangkan ekonomi, kirim serangan ke lawan.",355:"Beri tahu saya <span class=\"arr\">↗</span>",358:"Bentuk skuad, pilih taktik, pimpin musim.",361:"Cobalah bertahan di dunia pasca-kiamat.",
 364:"Sudah rilis",365:"Dapatkan di Google Play <span class=\"arr\">↗</span>",366:"Empat belas teka-teki logika klasik, level baru setiap hari. Sepenuhnya offline, tanpa waktu, tanpa buru-buru.",367:"Sudoku, Nonogram, Ratu, dan lainnya; level baru setiap hari.",368:"16 bahasa",369:"Sirene meraung! Selamatkan keluarga dan persediaanmu dalam 60 detik, lalu bertahan di bunker.",370:"60 detik",371:"Saat sirene meraung, kamu memilih siapa dan apa yang dibawa dari rumah.",372:"Hari-hari di bunker",373:"Bagi persediaan, ambil keputusan saat ada kejadian, hitung hari.",374:"Pilih pemimpinmu",375:"Siapa yang memimpin keluarga mengubah seluruh permainan.",376:"Pemain tunggal",377:"Sudah rilis · Teka-teki logika harian",378:"Tes tertutup · Bertahan hidup",379:"30 bahasa",
-380:"Rumah hari ini",381:"Setiap hari, rumah yang sama untuk semua orang. Selesaikan target harian dan mingguan, kumpulkan stempel, dapatkan kostum.",382:"Ekspedisi",383:"Dengarkan radio, pilih tempat di peta, lalu keluar mencari perbekalan. Belum tentu bisa kembali.",384:"Progresmu selalu ikut",385:"Masuk dengan Play Games untuk mencadangkan progres ke cloud dan masuk papan skor.",386:"12 akhir berbeda"
+380:"Rumah hari ini",381:"Setiap hari, rumah yang sama untuk semua orang. Selesaikan target harian dan mingguan, kumpulkan stempel, dapatkan kostum.",382:"Ekspedisi",383:"Dengarkan radio, pilih tempat di peta, lalu keluar mencari perbekalan. Belum tentu bisa kembali.",384:"Progresmu selalu ikut",385:"Masuk dengan Play Games untuk mencadangkan progres ke cloud dan masuk papan skor.",386:"12 akhir berbeda",
+387:"Manajer sepak bola · judul sementara",
+388:"Bertahan hidup di Mars",
+389:"Manajemen sekolah gladiator",
+390:"Petugas bea cukai · judul sementara",
+391:"Pra-registrasi dibuka · Game pesta &amp; kuis",
+392:"Sudah rilis · Auto-battler ransel",
+393:"Sudah rilis · Bertahan hidup",
+394:"Ikut uji tertutup",
+395:"Kamu petugas bea cukai di bandara. Periksa paspor, koper, dan cerita yang disampaikan; kamu yang memutuskan siapa yang lolos.",
+396:"Kamu memimpin sekolah gladiator. Pilih petarungmu, latih, lalu kirim ke arena; jaga agar penonton dan para pelindungmu tetap puas.",
+397:"Sapu debu merah, bangun Hab-mu, tanam kentang. Ubah Mars jadi tempat yang layak huni, selangkah demi selangkah.",
+398:"Tangkapan layar Doomsday Shelter",
+399:"Logo horizontal (latar gelap)",
+400:"Logo horizontal (transparan)",
+401:"Logo vertikal",
+402:"Ikon studio"
 };

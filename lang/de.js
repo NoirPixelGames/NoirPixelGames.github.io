@@ -116,5 +116,21 @@ NP.LANG = NP.LANG || {}; NP.LANG['de'] = {
 349:"Welle um Welle",350:"Goblins, Orks und Größeres; jede Welle sucht deine Schwachstelle.",351:"Strategie",
 354:"Bau deine Lane im Kradot-Universum, stärke deine Wirtschaft, schick Angriffe zum Gegner.",355:"Benachrichtigen lassen <span class=\"arr\">↗</span>",358:"Stell deinen Kader auf, wähle die Taktik, führe die Saison.",361:"Versuche, in einer postapokalyptischen Welt zu bestehen.",
 364:"Erhältlich",365:"Bei Google Play laden <span class=\"arr\">↗</span>",366:"Vierzehn klassische Logikrätsel, jeden Tag neue Level. Komplett offline, ohne Uhr, ohne Eile.",367:"Sudoku, Nonogramm, Damen und mehr; jeden Tag frische Level.",368:"16 Sprachen",369:"Die Sirenen heulen! Rette Familie und Vorräte in 60 Sekunden und überlebe im Bunker.",370:"60 Sekunden",371:"Während die Sirenen heulen, wählst du, wen und was du aus dem Haus mitnimmst.",372:"Tage im Bunker",373:"Teile die Vorräte ein, entscheide bei Ereignissen, zähle die Tage.",374:"Wähle deinen Anführer",375:"Wer die Familie anführt, verändert das ganze Spiel.",376:"Einzelspieler",377:"Erhältlich · Tägliche Logikrätsel",378:"Geschlossener Test · Überleben",379:"30 Sprachen",
-380:"Haus des Tages",381:"Jeden Tag dasselbe Haus für alle. Erfülle Tages- und Wochenziele, sammle Stempel und verdiene Outfits.",382:"Expeditionen",383:"Hör Funk, wähle einen Ort auf der Karte und zieh los, um Vorräte zu holen. Die Rückkehr ist nicht garantiert.",384:"Dein Spielstand reist mit",385:"Melde dich bei Play Games an: Dein Spielstand wird in der Cloud gesichert und du kommst in die Bestenliste.",386:"12 verschiedene Enden"
+380:"Haus des Tages",381:"Jeden Tag dasselbe Haus für alle. Erfülle Tages- und Wochenziele, sammle Stempel und verdiene Outfits.",382:"Expeditionen",383:"Hör Funk, wähle einen Ort auf der Karte und zieh los, um Vorräte zu holen. Die Rückkehr ist nicht garantiert.",384:"Dein Spielstand reist mit",385:"Melde dich bei Play Games an: Dein Spielstand wird in der Cloud gesichert und du kommst in die Bestenliste.",386:"12 verschiedene Enden",
+387:"Fußballmanager · Arbeitstitel",
+388:"Überleben auf dem Mars",
+389:"Gladiatorenschule leiten",
+390:"Zollbeamter · Arbeitstitel",
+391:"Vorregistrierung offen · Party- &amp; Quizspiele",
+392:"Erhältlich · Rucksack-Autobattler",
+393:"Erhältlich · Survival",
+394:"Am geschlossenen Test teilnehmen",
+395:"Du arbeitest beim Zoll am Flughafen. Prüfe den Pass, den Koffer und die Geschichte; du entscheidest, wer durchkommt.",
+396:"Du leitest eine Gladiatorenschule. Wähle deine Kämpfer, bilde sie aus und schick sie in die Arena; halte Publikum und Gönner bei Laune.",
+397:"Feg den roten Staub weg, bau dein Hab, zieh deine Kartoffeln. Mach den Mars Schritt für Schritt bewohnbar.",
+398:"Screenshot von Doomsday Shelter",
+399:"Horizontales Logo (dunkler Hintergrund)",
+400:"Horizontales Logo (transparent)",
+401:"Vertikales Logo",
+402:"Studio-Icon"
 };

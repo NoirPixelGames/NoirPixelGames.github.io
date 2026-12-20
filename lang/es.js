@@ -116,5 +116,21 @@ NP.LANG = NP.LANG || {}; NP.LANG['es'] = {
 349:"Oleada tras oleada",350:"Goblins, orcos y cosas más grandes; cada oleada busca tu punto débil.",351:"Estrategia",
 354:"Construye tu carril en el universo Kradot, haz crecer tu economía y envía ataques a tu rival.",355:"Avísame <span class=\"arr\">↗</span>",358:"Arma tu plantilla, elige la táctica y dirige la temporada.",361:"Intenta mantenerte en pie en un mundo postapocalíptico.",
 364:"Disponible",365:"Consíguelo en Google Play <span class=\"arr\">↗</span>",366:"Catorce puzles de lógica clásicos, niveles nuevos cada día. Totalmente sin conexión, sin reloj, sin prisas.",367:"Sudoku, Nonograma, Reinas y más; niveles nuevos cada día.",368:"16 idiomas",369:"¡Suenan las sirenas! Salva a tu familia y tus provisiones en 60 segundos y sobrevive en el refugio.",370:"60 segundos",371:"Mientras suenan las sirenas, eliges a quién y qué sacar de la casa.",372:"Días en el refugio",373:"Raciona las provisiones, decide ante los sucesos, cuenta los días.",374:"Elige a tu líder",375:"Quién lidera a la familia cambia toda la partida.",376:"Un jugador",377:"Disponible · Puzles de lógica diarios",378:"Prueba cerrada · Supervivencia",379:"30 idiomas",
-380:"Casa del día",381:"Cada día, la misma casa para todos. Cumple objetivos diarios y semanales, reúne sellos y gana trajes.",382:"Expediciones",383:"Escucha la radio, elige un lugar en el mapa y sal a por provisiones. Volver no está garantizado.",384:"Tu partida va contigo",385:"Inicia sesión en Play Games para guardar tu partida en la nube y entrar en la clasificación.",386:"12 finales distintos"
+380:"Casa del día",381:"Cada día, la misma casa para todos. Cumple objetivos diarios y semanales, reúne sellos y gana trajes.",382:"Expediciones",383:"Escucha la radio, elige un lugar en el mapa y sal a por provisiones. Volver no está garantizado.",384:"Tu partida va contigo",385:"Inicia sesión en Play Games para guardar tu partida en la nube y entrar en la clasificación.",386:"12 finales distintos",
+387:"Mánager de fútbol · título provisional",
+388:"Supervivencia en Marte",
+389:"Gestión de una escuela de gladiadores",
+390:"Agente de aduanas · título provisional",
+391:"Registro previo abierto · Fiesta y preguntas",
+392:"Disponible · Auto-battler de mochilas",
+393:"Disponible · Supervivencia",
+394:"Unirse a la prueba cerrada",
+395:"Trabajas en la aduana de un aeropuerto. Revisa el pasaporte, la maleta y la historia que te cuentan; tú decides quién pasa.",
+396:"Diriges una escuela de gladiadores. Elige a tus luchadores, entrénalos y llévalos a la arena; ten contentos al público y a tus mecenas.",
+397:"Barre el polvo rojo, construye tu Hab, cultiva tus patatas. Convierte Marte en un lugar habitable, paso a paso.",
+398:"Captura de Doomsday Shelter",
+399:"Logo horizontal (fondo oscuro)",
+400:"Logo horizontal (transparente)",
+401:"Logo vertical",
+402:"Icono del estudio"
 };

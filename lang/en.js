@@ -116,5 +116,21 @@ NP.LANG = NP.LANG || {}; NP.LANG['en'] = {
 349:"Wave after wave",350:"Goblins, orcs and bigger things; every wave probes your weak spot.",351:"Strategy",
 354:"Build your lane in the Kradot universe, grow your economy, send raids at your rival.",355:"Get notified <span class=\"arr\">↗</span>",358:"Build your squad, pick your tactics, run the season.",361:"Try to stay standing in a post-apocalyptic world.",
 364:"Out now",365:"Get it on Google Play <span class=\"arr\">↗</span>",366:"Fourteen classic logic puzzles, new levels every day. Fully offline, no timer, no rush.",367:"Sudoku, Nonogram, Queens and more; fresh levels every day.",368:"16 languages",369:"The sirens are wailing! Grab your family and supplies in 60 seconds and survive the shelter.",370:"60 seconds",371:"While the sirens wail, you choose who and what to take from the house.",372:"Days in the shelter",373:"Ration the supplies, decide on events, count the days.",374:"Choose your leader",375:"Who leads the family changes the whole game.",376:"Single player",377:"Out now · Daily logic puzzles",378:"Closed test · Survival",379:"30 languages",
-380:"House of the day",381:"The same house for everyone, every day. Finish daily and weekly goals, collect stamps, earn outfits.",382:"Expeditions",383:"Listen to the radio, pick a spot on the map and head out for supplies. Coming back is not guaranteed.",384:"Your save travels with you",385:"Sign in with Play Games to back up your save to the cloud and get on the leaderboards.",386:"12 different endings"
+380:"House of the day",381:"The same house for everyone, every day. Finish daily and weekly goals, collect stamps, earn outfits.",382:"Expeditions",383:"Listen to the radio, pick a spot on the map and head out for supplies. Coming back is not guaranteed.",384:"Your save travels with you",385:"Sign in with Play Games to back up your save to the cloud and get on the leaderboards.",386:"12 different endings",
+387:"Football manager · working title",
+388:"Survival on Mars",
+389:"Gladiator school management",
+390:"Customs officer · working title",
+391:"Pre-registration open · Party &amp; trivia games",
+392:"Out now · Backpack auto-battler",
+393:"Out now · Survival",
+394:"Join the closed test",
+395:"You are a customs officer at an airport. Check the passport, the suitcase and the story; you decide who gets through.",
+396:"You run a gladiator school. Pick your fighters, train them and send them into the arena; keep the crowd and your patrons happy.",
+397:"Sweep the red dust, build your Hab, grow your potatoes. Turn Mars into a livable place, step by step.",
+398:"Doomsday Shelter screenshot",
+399:"Horizontal logo (dark background)",
+400:"Horizontal logo (transparent)",
+401:"Vertical logo",
+402:"Studio icon"
 };
