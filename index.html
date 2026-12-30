@@ -5,69 +5,105 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Noir Pixel Games — Bağımsız mobil oyun stüdyosu</title>
 <meta name="description" content="Noir Pixel Games, Türkiye’den bağımsız bir mobil oyun stüdyosu. Zar RPG’sinden kule savunmasına, telefona sığan tam boy oyunlar. Ön kayıt ve kapalı test.">
-<meta name="theme-color" content="#1c1d21">
+<meta name="theme-color" content="#0a0a0a">
 <link rel="icon" href="kit/favicon_32.png"><link rel="apple-touch-icon" href="kit/apple-touch-icon.png">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Noir Pixel Games"><meta property="og:url" content="https://noirpixelgames.github.io/"><meta property="og:locale" content="en_US">
 <meta property="og:title" content="Noir Pixel Games — Indie mobile game studio"><meta property="og:description" content="Full-size games that fit in your pocket: dice RPG, tower defense, daily logic puzzles and more.">
 <meta property="og:image" content="https://noirpixelgames.github.io/kit/og_1200x630.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&family=Montserrat:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400..800&family=Sofia+Sans+Extra+Condensed:wght@600..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="v2.css">
 </head>
 <body data-page="home">
 <main>
-  <section class="hero">
-    <div class="hero-bg" id="vitrin" aria-hidden="true"></div>
+
+  <section class="acilis">
     <div class="wrap">
-      <span class="label reveal">Bağımsız oyun stüdyosu · Türkiye</span>
-      <h1 class="display reveal" style="--d:80ms">Küçük ekran, <em>büyük</em> dünyalar.</h1>
-      <a class="now-showing reveal" id="simdi" href="oyunlar.html" style="--d:120ms"><span class="ns-dot"></span><span class="ns-txt">Vitrinde</span><b id="simdi-ad">Element TD</b><span class="arr">→</span></a>
-      <div class="hero-foot">
-        <div class="reveal" style="--d:160ms">
-          <p class="lede">Zarla kurulan bir zindandan dört elementli bir geçide. Derin sistemler, adil ilerleme ve oyuncuyu sıkıştırmayan reklam — her oyunumuzun yayın şartı.</p>
-          <div class="btns"><a class="btn solid" href="https://play.google.com/store/apps/dev?id=6997728629227523627" target="_blank" rel="noopener">Google Play <span class="arr">↗</span></a><a class="btn" href="oyunlar.html">Oyunları keşfet <span class="arr">→</span></a></div>
-        </div>
-        <div class="stats reveal" style="--d:240ms">
-          <div><b data-count="all">10</b><span>Proje</span></div>
-          <div><b data-count="out">1</b><span>Yayında</span></div>
-          <div><b data-count="live">2</b><span>Ön kayıt</span></div>
-          <div><b data-count="test">5</b><span>Kapalı test</span></div>
-        </div>
-      </div>
+      <h1 class="display">Küçük ekran, <em>büyük</em> dünyalar.</h1>
+      <p>Türkiye’den bağımsız bir oyun stüdyosuyuz. Tasarımdan sunucuya, mağaza sayfasından güncellemeye kadar her şey aynı elden çıkıyor.</p>
     </div>
   </section>
-
-  <div class="band" aria-hidden="true"><div>
-    <span>Zar RPG</span><span>Kule savunması</span><span>Çanta savaşı</span><span>Günlük bulmaca</span><span>Parti oyunları</span><span>Futbol menajerliği</span><span>Hayatta kalma</span>
-    <span>Zar RPG</span><span>Kule savunması</span><span>Çanta savaşı</span><span>Günlük bulmaca</span><span>Parti oyunları</span><span>Futbol menajerliği</span><span>Hayatta kalma</span>
-  </div></div>
-
-  <section class="section" style="padding-bottom:clamp(40px,6vh,72px)">
-    <div class="wrap">
-      <div class="head split">
-        <div><span class="label reveal">Öne çıkan</span><h2 class="h2 reveal" style="margin-top:20px">Şu an <em>sahnede</em></h2></div>
-        <div class="rail-nav reveal"><button aria-label="Önceki" data-dir="-1">←</button><button aria-label="Sonraki" data-dir="1">→</button></div>
-      </div>
-    </div>
-    <div class="rail" id="rail"></div>
-  </section>
+  <div class="duvar" id="duvar"></div>
 
   <section class="section">
     <div class="wrap">
-      <div class="head split">
-        <div><span class="label reveal">01 — Oyunlar</span><h2 class="h2 reveal" style="margin-top:20px">Raftaki <em>dünyalar</em></h2></div>
-        <a class="btn reveal" href="oyunlar.html">Tüm oyunlar <span class="arr">→</span></a>
-      </div>
+      <div class="head split"><h2 class="h2">Raftaki <em>dünyalar</em></h2><a class="link" href="oyunlar.html">Tüm oyunlar <span class="arr">→</span></a></div>
       <div class="grid" id="raf"></div>
     </div>
   </section>
 
+  <div class="siyah oda" id="oda" style="--oda:#1a0e07">
+    <div class="sekmeler notranslate" role="tablist" aria-label="Noir Pixel"><button role="tab" id="s-zar" aria-controls="o-zar" aria-selected="true" tabindex="0">Dark Roll Dungeon</button><button role="tab" id="s-siginak" aria-controls="o-siginak" aria-selected="false" tabindex="-1">Doomsday Shelter</button><button role="tab" id="s-simya" aria-controls="o-simya" aria-selected="false" tabindex="-1">Element TD</button><button role="tab" id="s-kizil" aria-controls="o-kizil" aria-selected="false" tabindex="-1">Mars Sweepers</button><button role="tab" id="s-kabin4" aria-controls="o-kabin4" aria-selected="false" tabindex="-1">Border Protocol</button></div>
+  <section class="sahne" id="o-zar" role="tabpanel" aria-labelledby="s-zar" data-oda="#1a0e07">
+    <div class="sahne-bg" aria-hidden="true"><img src="img/drd_usta.webp" alt="" loading="lazy"></div>
+    <div class="wrap zar-ic">
+      <div class="anlat"><h2 class="h2">Bu masada beş zar var. Sıra sende.</h2></div>
+      <div class="oyun-sira">
+        <div class="zarlar notranslate" id="zarlar"></div>
+        <div class="el-sonuc" aria-live="polite"><b id="el"></b><span class="car notranslate" id="carpan"></span><small id="usta"></small></div>
+        <div><button class="btn solid" id="at"></button><span id="hak" class="notranslate" aria-hidden="true"></span></div>
+      </div>
+      <div class="anlat"><p>Tutmak istediğin zara dokun, kalanı yeniden at. Çarpanlar <a class="link" href="oyun.html?g=roll-dungeon">Dark Roll Dungeon</a>’daki gibi.</p></div>
+    </div>
+  </section>
+  <section class="sahne" id="o-siginak" role="tabpanel" aria-labelledby="s-siginak" data-oda="#1d0a0d" style="--c1:#fff" hidden>
+    <div class="wrap yan">
+      <div class="anlat">
+        <h2 class="h2">Siren çaldı. <em>Dört yerin</em> var.</h2>
+        <p>İnsanlar iki yer kaplar, köpek üç. Kimi alacağını sen seç, sonra kapıyı kapat.</p>
+      </div>
+      <div>
+        <div class="esyalar" id="esyalar"></div>
+        <div class="canta"><div class="gozler" id="gozler" aria-hidden="true"></div><button class="btn" id="kapi"></button></div>
+        <div class="geride" id="geride" hidden aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+  <section class="sahne" id="o-simya" role="tabpanel" aria-labelledby="s-simya" data-oda="#160e29" style="--c1:#fff" hidden>
+    <div class="wrap yan">
+      <div class="anlat">
+        <h2 class="h2">Altı element. <em>İkisini</em> birleştir.</h2>
+        <p>Aynısından iki tane de olur. Bu masada 21 güç saklı, oyunda 175.</p>
+        <span class="sayac notranslate" id="bulunan"></span>
+      </div>
+      <div><div class="pota notranslate" id="pota" aria-live="polite"></div><div class="elementler notranslate" id="elementler"></div></div>
+    </div>
+  </section>
+  <section class="sahne" id="o-kizil" role="tabpanel" aria-labelledby="s-kizil" data-oda="#2a0f06" style="--c1:#fff" hidden>
+    <div class="wrap">
+      <div class="anlat">
+        <h2 class="h2">Aynı tepe, <em>başka gökyüzü.</em></h2>
+        <p>Çizgiyi çek. Solda işin başı, sağda sonu; iki kare de oyunun içinden.</p>
+      </div>
+      <div class="mars" id="mars"><img src="img/mars_once.webp" alt="" loading="lazy"><img src="img/mars_sonra.webp" alt="" loading="lazy"><span aria-hidden="true">↔</span><input type="range" min="2" max="98" value="50" aria-label="Mars’ın önceki ve sonraki hâli"></div>
+    </div>
+  </section>
+  <section class="sahne" id="o-kabin4" role="tabpanel" aria-labelledby="s-kabin4" data-oda="#06202c" style="--c1:#fff" hidden>
+    <div class="wrap yan">
+      <div class="anlat">
+        <h2 class="h2">Alexander Weber geçmek istiyor. <em>Geçer mi?</em></h2>
+        <p>Cevap masadaki evrakın birinde yazıyor.</p>
+        <div class="btns"><button class="btn" data-karar="gec">Geçir</button><button class="btn" data-karar="tut">Gözaltına al</button></div>
+        <p class="hukum" id="hukum" aria-live="polite"></p>
+      </div>
+      <div class="kabin" id="kabin"><div class="kay" tabindex="0" role="region" aria-label="Border Protocol"><img src="img/border_masa.webp" alt="Border Protocol" loading="lazy"></div></div>
+    </div>
+  </section>
+  </div>
+
   <section class="section">
+    <div class="wrap">
+      <div class="head"><h2 class="h2">Yapımda</h2></div>
+      <div class="satirlar" id="yapim"></div>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--bg-2)">
     <div class="wrap two">
-      <div><span class="label reveal">02 — Stüdyo</span><h2 class="h2 reveal" style="margin-top:20px">Adımızdaki <em>“Pixel”</em></h2></div>
-      <div class="prose reveal">
-        <p class="quote" style="margin-bottom:28px">“Stüdyonun adını değiştirmedim. Nereden başladığımı anlatıyor.”</p>
-        <p>Üç küçük, elle çizilmiş oyunla başladık. Bir sel, yanan bir bilgisayar ve kaybolan bir yıldan sonra yeniden kurduk. Bugün aynı anda on iki proje yürütüyoruz; tasarımdan sunucuya, mağaza sayfasından güncellemeye kadar her şey aynı elden çıkıyor.</p>
+      <h2 class="h2">Adımızdaki <em>“Pixel”</em></h2>
+      <div class="prose">
+        <p>Üç küçük, elle çizilmiş oyunla başladık. Sonra bir sel, ardından tamircide yanan bir bilgisayar; bir yıllık iş gitti. Yeniden kurduk. Bu sayfada oynadıkların o yıldan sonra yapıldı.</p>
+        <p class="quote" style="margin:1em 0 .7em">“Stüdyonun adını değiştirmedim. Nereden başladığımı anlatıyor.”</p>
         <a class="btn" href="studyo.html">Hikayemizi oku <span class="arr">→</span></a>
       </div>
     </div>
@@ -75,90 +111,43 @@
 
   <section class="section" id="ilkeler">
     <div class="wrap">
-      <div class="head"><span class="label reveal">03 — İlkelerimiz</span><h2 class="h2 reveal">Oyuncuyu <em>sıkıştırmayan</em> oyun</h2></div>
+      <div class="head"><h2 class="h2">Oyuncuyu <em>sıkıştırmayan</em> oyun</h2></div>
       <div class="cols">
         <div class="item reveal"><span class="num">01</span><h3 class="h3">Karar, şans değil</h3><p>Zar da atsan bulmaca da çözsen seçim senin. Sistemler derin; öğrenilecek bir şey hep kalır.</p></div>
         <div class="item reveal" style="--d:80ms"><span class="num">02</span><h3 class="h3">Çevrimdışı çalışır</h3><p>Metroda, uçakta, çekmeyen yerde açılır. İnternet yalnız sıralama ve bulut kaydı için.</p></div>
-        <div class="item reveal" style="--d:160ms"><span class="num">03</span><h3 class="h3">Karanlık desen yok</h3><p>Zorunlu reklam, bekleme duvarı, sahte aciliyet yok. Reklam seyrek, molada ve geri sayımla.</p></div>
+        <div class="item reveal" style="--d:160ms"><span class="num">03</span><h3 class="h3">Karanlık desen yok</h3><p>Oyunun ortasında reklam açılmaz. Bekleme duvarı, sahte aciliyet yok.</p></div>
         <div class="item reveal" style="--d:240ms"><span class="num">04</span><h3 class="h3">Herkes oynayabilsin</h3><p>Renk körü modları, büyük yazı, hareketi azalt. Hesap açmadan oynanır.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap">
-      <div class="head split">
-        <div><span class="label reveal">04 — Kapalı test</span><h2 class="h2 reveal" style="margin-top:20px">Herkesten <em>önce</em> oyna</h2></div>
-        <a class="btn solid reveal" href="test-merkezi.html">Test merkezi <span class="arr">→</span></a>
-      </div>
-      <div class="steps">
-        <div class="step reveal"><b>Gruba katıl</b><p>Play Store’da kullandığın Google hesabıyla test grubumuza katıl. Tek grup, bütün oyunlar.</p></div>
-        <div class="step reveal" style="--d:80ms"><b>Testçi ol</b><p>Oyunun test sayfasında “Test kullanıcısı ol”a dokun.</p></div>
-        <div class="step reveal" style="--d:160ms"><b>14 gün yüklü tut</b><p>Her gün oynamak şart değil. Geri bildirimin sürüm notlarının ana girdisi.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap cols" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))">
-      <a class="panel reveal" href="is-birligi.html" style="display:grid;gap:18px">
-        <span class="label">05 — İş birliği</span><h3 class="h2" style="font-size:clamp(34px,3.6vw,52px)">Birlikte <em>çalışalım</em></h3>
-        <p class="muted" style="margin:0">Yayıncılar, sanatçılar, çevirmenler ve içerik üreticileri. Cevap aynı gün, karar tek yerden.</p><span class="link" style="justify-self:start">Ayrıntılar →</span>
-      </a>
-      <a class="panel reveal" href="basin.html" style="display:grid;gap:18px;--d:80ms">
-        <span class="label">06 — Basın</span><h3 class="h2" style="font-size:clamp(34px,3.6vw,52px)">Basın <em>kiti</em></h3>
-        <p class="muted" style="margin:0">Künye, logolar, oyun görselleri ve yayın öncesi sürüm talepleri için her şey tek sayfada.</p><span class="link" style="justify-self:start">Kiti aç →</span>
-      </a>
-    </div>
-  </section>
-
-  <section class="section" style="text-align:center">
-    <div class="wrap" style="display:grid;gap:28px;justify-items:center">
-      <span class="label reveal">İletişim</span>
-      <h2 class="display reveal" style="font-size:clamp(46px,7vw,112px)">Bir fikrin mi <em>var?</em></h2>
-      <a class="btn solid reveal" href="mailto:iletisim.noirpixel@gmail.com">iletisim.noirpixel@gmail.com <span class="arr">→</span></a>
+  <section class="section" style="padding-top:0">
+    <div class="wrap yollar">
+      <a href="test-merkezi.html"><span class="h2">Herkesten <em>önce</em> oyna.</span><p>Kapalı testteki oyunlarımızı ilk sen dene. Tek bir test grubu bütün oyunlarımızı kapsıyor; katılmak iki dakika sürer.</p></a>
+      <a href="is-birligi.html"><span class="h2">Birlikte <em>çalışalım</em></span><p>Yayıncılar, sanatçılar, çevirmenler ve içerik üreticileri. Cevap aynı gün, karar tek yerden.</p></a>
+      <a href="basin.html"><span class="h2">Basın <em>kiti</em></span><p>Künye, logolar, oyun görselleri ve yayın öncesi sürüm talepleri için her şey tek sayfada.</p></a>
     </div>
   </section>
 </main>
 <script src="data.js"></script>
 <script src="layout.js"></script>
 <script src="i18n.js"></script>
+<script src="sahne-veri.js"></script>
+<script src="sahne.js"></script>
 <script>
-document.getElementById('raf').innerHTML = NP.GAMES.filter(g => g.status !== 'secret').map(NP.card).join('');
-// one cikan ray: buyuk sinematik kartlar
 (() => {
-  const rail = document.getElementById('rail');
-  rail.innerHTML = NP.GAMES.filter(g => g.art && g.status !== 'dev').map((g, i) => `
-    <a class="slide reveal" href="oyun.html?g=${g.slug}" style="--c1:${g.c1};--c2:${g.c2};--d:${i * 70}ms">
-      <img src="${g.art}" alt="" loading="lazy">
-      <span class="slide-meta"><span class="st ${NP.STATUS[g.status].cls}">${NP.STATUS[g.status].label}</span>
-        <b>${g.name}</b><small>${g.lede}</small><span class="link">Oyunu gör →</span></span>
-    </a>`).join('');
-  document.querySelectorAll('.rail-nav button').forEach(b => b.addEventListener('click', () => {
-    const w = rail.querySelector('.slide').getBoundingClientRect().width + 20;
-    rail.scrollBy({ left: w * +b.dataset.dir, behavior: 'smooth' });
-  }));
-  // fareyle surukle
-  let down = false, sx = 0, sl = 0, moved = false;
-  rail.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; down = true; moved = false; sx = e.clientX; sl = rail.scrollLeft; rail.classList.add('drag'); });
-  addEventListener('pointerup', () => { down = false; rail.classList.remove('drag'); });
-  rail.addEventListener('pointermove', e => { if (!down) return; const dx = e.clientX - sx; if (Math.abs(dx) > 4) moved = true; rail.scrollLeft = sl - dx; });
-  rail.addEventListener('click', e => { if (moved) { e.preventDefault(); moved = false; } }, true);
-})();
-// vitrin: ana gorseller yavas yakinlasma + capraz gecis; alttaki etiket oyunu soyler
-(() => {
-  const list = ['element-td', 'kradot-backpack', 'roll-dungeon', 'hype-puzzle'].map(NP.game);
-  const box = document.getElementById('vitrin'), ad = document.getElementById('simdi-ad'), link = document.getElementById('simdi');
-  box.innerHTML = list.map((g, i) => `<img src="${g.art}" alt="" class="${i ? '' : 'on'}" style="--c1:${g.c1}">`).join('');
-  const imgs = box.querySelectorAll('img');
-  let i = 0;
-  const show = k => {
-    imgs.forEach((im, j) => im.classList.toggle('on', j === k));
-    ad.textContent = list[k].name; link.href = `oyun.html?g=${list[k].slug}`;
-    link.classList.remove('tick'); void link.offsetWidth; link.classList.add('tick');
-  };
-  show(0);
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(() => show(i = (i + 1) % list.length), 5200);
+  const yap = (id, h) => { document.getElementById(id).innerHTML = h; };
+  const acik = ['out', 'live', 'test'];
+  yap('raf', NP.GAMES.filter(g => acik.includes(g.status)).sort((a, b) => acik.indexOf(a.status) - acik.indexOf(b.status)).map(NP.card).join(''));
+  yap('yapim', NP.GAMES.filter(g => g.status === 'dev').sort((a, b) => !(a.art || a.shots) - !(b.art || b.shots)).map(NP.satir).join(''));
+  // duvar: uzerine gelinen (telefonda dokunulan) oyun acilir, acik olana basinca sayfasina gidilir
+  const d = document.getElementById('duvar');
+  const liste = [['roll-dungeon', '10% 50%'], ['ludus'], ['doomsday'], ['kradot-backpack', '68% 50%'], ['mars-sweepers', '22% 50%', 'img/mars_shot_1.webp'], ['element-td'], ['hype-puzzle'], ['daily-puzzles']];
+  d.innerHTML = liste.map(([s, p, im], i) => { const g = NP.game(s); return `<a href="${g.page}" class="${i ? '' : 'acik'}" style="--p:${p || g.odak || '50% 50%'}"><img src="${im || g.art}" alt="" ${i ? '' : 'fetchpriority="high"'}><span class="ad notranslate" aria-hidden="true">${g.name}</span><span class="bilgi"><b class="notranslate">${g.name}</b><small>${g.genre}</small><span class="sts">${NP.chips(g)}</span></span></a>`; }).join('');
+  const ac = a => [...d.children].forEach(x => x.classList.toggle('acik', x === a));
+  d.addEventListener('pointerover', e => { const a = e.target.closest('a'); if (a && e.pointerType === 'mouse') ac(a); });
+  d.addEventListener('focusin', e => { if (e.target.matches(':focus-visible')) ac(e.target); });
+  d.addEventListener('click', e => { const a = e.target.closest('a'); if (a && !a.classList.contains('acik')) { e.preventDefault(); ac(a); } });
 })();
 </script>
 </body>

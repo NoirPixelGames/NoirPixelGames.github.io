@@ -12,8 +12,8 @@
   ];
   const CODES = LANGS.map(l => l[0]);
   const RTL = ['ar', 'fa', 'ur'];
-  const FONT = { ja: 'Noto+Sans+JP', ko: 'Noto+Sans+KR', 'zh-CN': 'Noto+Sans+SC', 'zh-TW': 'Noto+Sans+TC', hi: 'Noto+Sans+Devanagari', ar: 'Noto+Sans+Arabic', ru: 'Noto+Serif', pl: null,
-    uk: 'Noto+Serif', el: 'Noto+Serif', vi: 'Noto+Serif', th: 'Noto+Sans+Thai', bn: 'Noto+Sans+Bengali', fa: 'Noto+Sans+Arabic', ur: 'Noto+Sans+Arabic' };
+  const FONT = { ja: 'Noto+Sans+JP', ko: 'Noto+Sans+KR', 'zh-CN': 'Noto+Sans+SC', 'zh-TW': 'Noto+Sans+TC', hi: 'Noto+Sans+Devanagari', ar: 'Noto+Sans+Arabic', 
+    vi: 'Be+Vietnam+Pro', th: 'Noto+Sans+Thai', bn: 'Noto+Sans+Bengali', fa: 'Noto+Sans+Arabic', ur: 'Noto+Sans+Arabic' };
   // bolge -> once onerilecek diller (secicide ustte)
   const REGION = {
     TR: ['tr', 'en'], DE: ['de', 'en'], AT: ['de', 'en'], CH: ['de', 'fr', 'it'], FR: ['fr', 'en'], BE: ['nl', 'fr', 'en'], ES: ['es', 'en'],
@@ -129,7 +129,7 @@
         KEYS.forEach((k, i) => { const v = NP.LANG[code][i]; if (v) DICT[key(k)] = v; });
       } catch (e) { DICT = {}; }
     }
-    NP.translate();
+    NP.translate(); dispatchEvent(new Event('np-lang'));
     paint();
   }
 
